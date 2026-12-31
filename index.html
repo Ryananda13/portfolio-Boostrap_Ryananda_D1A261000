@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="id" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryananda Eka Pratama — Web Developer Portfolio</title>
+  <meta name="description" content="Portofolio Ryananda Eka Pratama">
+  <!-- Inisialisasi Light/Dark Mode -->
+  <script>
+    (() => {
+      const stored = localStorage.getItem("portfolio-theme");
+      const dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-bs-theme", stored || (dark ? "dark" : "light"));
+    })();
+  </script>
+  <!-- Bootstrap 6.0.0-alpha.2 CSS CDN -->
+  <link href="bootstrap-6.0.0-alpha.2-dist/css/bootstrap.min.css" rel="stylesheet">
+  </head>
+<body class="bg-body fg-body">
+  <!-- Awal Navbar -->
+  <nav class="navbar lg:navbar-expand sticky-top bg-body border-bottom shadow-sm" aria-label="Navigasi utama">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Ryananda Eka Pratama</a>
+      <div class="d-flex align-items-center gap-2 ms-auto lg:d-none">
+        <button class="btn-icon btn-outline theme-secondary" type="button" data-theme-toggle aria-label="Ganti tema tampilan"><svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg><svg class="icon-sun d-none" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" /></svg></button>
+        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Buka menu navigasi"><span class="navbar-toggler-icon" aria-hidden="true"></span></button>
+      </div>
+      <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+        <div class="drawer-header border-bottom">
+          <h5 class="drawer-title fw-semibold" id="navbarNavLabel">Menu</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Tutup menu"></button>
+        </div>
+        <div class="drawer-body">
+          <ul class="nav navbar-nav lg:ms-auto align-items-start lg:align-items-center gap-2">
+            <li class="nav-item"><a class="nav-link px-4 rounded-pill active fg-primary bg-subtle-primary fw-semibold" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link px-4 rounded-pill fw-medium" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link px-4 rounded-pill fw-medium" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link px-4 rounded-pill fw-medium" href="#contact">Contact</a></li>
+          </ul>
+          <button class="btn-icon btn-outline theme-secondary d-none lg:d-inline-flex ms-4" type="button" data-theme-toggle aria-label="Ganti tema tampilan"><svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" /></svg><svg class="icon-sun d-none" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" /></svg></button>
+        </div>
+      </dialog>
+    </div>
+  </nav>
+  <!-- Akhir Navbar -->
+
+  <main>
+    <!-- Awal Hero -->
+    <section id="home" class="py-10 lg:py-12">
+      <div class="container">
+        <div class="row align-items-center justify-content-between gy-7 gx-7">
+          <div class="lg:col-6 text-center lg:text-start">
+            <h1 class="fs-5xl fw-bold lh-1 mb-4">Ryananda Eka <span class="fg-primary">Pratama</span></h1>
+            <p class="fs-xl fw-medium fg-1 mb-4">Calon Web Developer</p>
+            <p class="fs-md fg-2 lh-lg mb-7">Mahasiswa Sistem Informasi yang tertarik pada dunia web dan komputer.</p>
+            <div class="d-flex flex-wrap justify-content-center lg:justify-content-start gap-3">
+              <a href="#projects" class="btn btn-solid theme-primary btn-lg rounded-pill px-6">My Projects →</a>
+              <a href="#contact" class="btn btn-outline theme-secondary btn-lg rounded-pill px-6">Contact Me</a>
+            </div>
+          </div>
+          <div class="lg:col-5 order-first lg:order-last text-center">
+            <div class="d-inline-flex p-4 rounded-circle bg-subtle-primary bg-opacity-50 border border-subtle-primary shadow-lg shadow-primary shadow-opacity-20">
+              <div class="p-2 rounded-circle bg-body shadow-sm">
+                <img src="img/1.jpg" alt="Foto profil Ryananda" width="260" height="260" class="rounded-circle ratio-1x1 object-fit-cover d-block img-fluid">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Akhir Hero -->
+
+    <!-- Awal About -->
+    <section id="about" class="bg-1 border-y py-11">
+      <div class="container">
+        <div class="row align-items-end justify-content-between gy-4 mb-9">
+          <div class="lg:col-6"><p class="font-monospace text-uppercase fs-xs fg-primary fw-semibold mb-2">01 — About</p><h2 class="fs-3xl fw-bold lh-sm mb-0">About Me</h2></div>
+          <div class="lg:col-5"><p class="fg-2 lh-lg mb-0">Saya sedang belajar membangun website, sambil bekerja sebagai freelancer.</p></div>
+        </div>
+        <div class="row g-6">
+          <div class="md:col-4">
+            <article class="card h-100 rounded-8 shadow-sm">
+              <div class="card-body p-6">
+                <div class="d-inline-flex align-items-center justify-content-center align-self-start bg-subtle-primary fg-primary rounded-6 p-3 mb-3" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" /><path d="M3 9h18" /><path d="M9 21V9" /></svg></div>
+                <h3 class="fs-lg fw-semibold">Mahasiswa Sistem Informasi</h3>
+                <p class="fg-2 fs-sm lh-lg">Kuliah di Fakultas Ilmu Komputer Universitas Subang, kelas 1C.</p>
+              </div>
+            </article>
+          </div>
+          <div class="md:col-4">
+            <article class="card h-100 rounded-8 shadow-sm">
+              <div class="card-body p-6">
+                <div class="d-inline-flex align-items-center justify-content-center align-self-start bg-subtle-primary fg-primary rounded-6 p-3 mb-3" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg></div>
+                <h3 class="fs-lg fw-semibold">Belajar web</h3>
+                <p class="fg-2 fs-sm lh-lg">Mempelajari HTML, CSS, JavaScript, dan Bootstrap untuk menjadi web developer.</p>
+              </div>
+            </article>
+          </div>
+          <div class="md:col-4">
+            <article class="card h-100 rounded-8 shadow-sm">
+              <div class="card-body p-6">
+                <div class="d-inline-flex align-items-center justify-content-center align-self-start bg-subtle-primary fg-primary rounded-6 p-3 mb-3" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" /></svg></div>
+                <h3 class="fs-lg fw-semibold">Tujuan</h3>
+                <p class="fg-2 fs-sm lh-lg">Membuka dan menjalankan bisnis sendiri dengan website buatan sendiri.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Akhir About -->
+
+    <!-- Awal Projects -->
+    <section id="projects" class="py-11">
+      <div class="container">
+        <div class="row align-items-end justify-content-between gy-4 mb-9">
+          <div class="lg:col-6"><p class="font-monospace text-uppercase fs-xs fg-primary fw-semibold mb-2">02 — Projects</p><h2 class="fs-3xl fw-bold lh-sm mb-0">My Projects</h2></div>
+          <div class="lg:col-5"><p class="fg-2 lh-lg mb-0">Dokumentasi kegiatan lapangan selama kuliah.</p></div>
+        </div>
+        <div class="row g-6">
+          <!-- Project 1 -->
+          <div class="md:col-12 lg:col-8">
+            <article class="card h-100 overflow-hidden rounded-8 shadow-sm">
+              <div class="row g-0 h-100">
+                <div class="lg:col-6"><img src="img/projects/pj1.jpg" alt="Penyerahan Surat ke UMKM" class="w-100 h-100 ratio-16x9 object-fit-cover d-block"></div>
+                <div class="lg:col-6 d-flex"><div class="card-body p-6 justify-content-center">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-2"><span class="badge badge-subtle theme-primary rounded-pill">Featured</span><span class="font-monospace fs-xs fg-3">01</span></div>
+                <h3 class="fs-lg fw-semibold">Penyerahan Surat ke UMKM</h3>
+                <p class="fg-2 fs-sm lh-lg">Menyerahkan surat dari Fakultas Ilmu Komputer di tempat usaha.</p>
+                <div class="d-flex flex-wrap gap-2 mt-auto pt-3"><span class="badge bg-1 fg-2 border rounded-pill font-monospace fw-normal">UMKM</span><span class="badge bg-1 fg-2 border rounded-pill font-monospace fw-normal">Kuliah</span></div>
+                </div></div>
+              </div>
+            </article>
+          </div>
+          <!-- Project 2 -->
+          <div class="md:col-6 lg:col-4">
+            <article class="card h-100 overflow-hidden rounded-8 shadow-sm">
+              <img src="img/projects/pj2.jpg" alt="Wawancara UMKM" class="card-img-top ratio-16x9 object-fit-cover">
+              <div class="card-body p-6">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-2"><span class="badge badge-outline theme-secondary rounded-pill">Wawancara</span><span class="font-monospace fs-xs fg-3">02</span></div>
+                <h3 class="fs-lg fw-semibold">Wawancara UMKM</h3>
+                <p class="fg-2 fs-sm lh-lg">Mencatat informasi langsung dari narasumber.</p>
+                <div class="d-flex flex-wrap gap-2 mt-auto pt-3"><span class="badge bg-1 fg-2 border rounded-pill font-monospace fw-normal">Wawancara</span><span class="badge bg-1 fg-2 border rounded-pill font-monospace fw-normal">Data</span></div>
+              </div>
+            </article>
+          </div>
+          <!-- Project 3 -->
+          <div class="md:col-6 lg:col-4">
+            <article class="card h-100 overflow-hidden rounded-8 shadow-sm">
+              <img src="img/projects/pj3.jpg" alt="Diskusi Lapangan" class="card-img-top ratio-16x9 object-fit-cover">
+              <div class="card-body p-6">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-2"><span class="badge badge-outline theme-secondary rounded-pill">Diskusi</span><span class="font-monospace fs-xs fg-3">03</span></div>
+                <h3 class="fs-lg fw-semibold">Diskusi Lapangan</h3>
+                <p class="fg-2 fs-sm lh-lg">Membahas dokumen bersama narasumber.</p>
+                <div class="d-flex flex-wrap gap-2 mt-auto pt-3"><span class="badge bg-1 fg-2 border rounded-pill font-monospace fw-normal">Diskusi</span><span class="badge bg-1 fg-2 border rounded-pill font-monospace fw-normal">Dokumen</span></div>
+              </div>
+            </article>
+          </div>
+          <!-- Project 4 -->
+          <div class="md:col-6 lg:col-4">
+            <article class="card h-100 overflow-hidden rounded-8 shadow-sm">
+              <img src="img/projects/pj4.jpg" alt="Penyerahan Surat" class="card-img-top ratio-16x9 object-fit-cover">
+              <div class="card-body p-6">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-2"><span class="badge badge-outline theme-secondary rounded-pill">Kegiatan</span><span class="font-monospace fs-xs fg-3">04</span></div>
+                <h3 class="fs-lg fw-semibold">Penyerahan Surat</h3>
+                <p class="fg-2 fs-sm lh-lg">Foto bersama saat penyerahan surat dari fakultas.</p>
+                <div class="d-flex flex-wrap gap-2 mt-auto pt-3"><span class="badge bg-1 fg-2 border rounded-pill font-monospace fw-normal">Kegiatan</span><span class="badge bg-1 fg-2 border rounded-pill font-monospace fw-normal">Kuliah</span></div>
+              </div>
+            </article>
+          </div>
+          <!-- Project 5 -->
+          <div class="md:col-6 lg:col-4">
+            <article class="card h-100 overflow-hidden rounded-8 shadow-sm">
+              <img src="img/projects/pj5.jpg" alt="Observasi Jaringan" class="card-img-top ratio-16x9 object-fit-cover">
+              <div class="card-body p-6">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-2"><span class="badge badge-outline theme-secondary rounded-pill">Jaringan</span><span class="font-monospace fs-xs fg-3">05</span></div>
+                <h3 class="fs-lg fw-semibold">Observasi Jaringan</h3>
+                <p class="fg-2 fs-sm lh-lg">Melihat perangkat jaringan pada rak server.</p>
+                <div class="d-flex flex-wrap gap-2 mt-auto pt-3"><span class="badge bg-1 fg-2 border rounded-pill font-monospace fw-normal">Jaringan</span><span class="badge bg-1 fg-2 border rounded-pill font-monospace fw-normal">Observasi</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Akhir Projects -->
+
+    <!-- Awal Contact -->
+    <section id="contact" class="bg-1 border-top py-11">
+      <div class="container">
+        <div class="row gy-7 gx-7 align-items-start">
+          <div class="lg:col-5">
+            <p class="font-monospace text-uppercase fs-xs fg-primary fw-semibold mb-2">03 — Contact</p>
+            <h2 class="fs-3xl fw-bold lh-sm mb-4">Contact Me</h2>
+            <p class="fg-2 lh-lg mb-7">Silakan hubungi saya untuk bertanya atau bekerja sama.</p>
+            <div class="d-flex flex-column gap-4">
+              <div class="card rounded-7 shadow-sm"><div class="card-body p-4 d-flex flex-row align-items-center gap-4">
+                <div class="d-inline-flex align-items-center justify-content-center align-self-start bg-subtle-primary fg-primary rounded-6 p-3" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg></div>
+                <div><div class="fs-xs fg-3">Email</div><a href="mailto:emailkamu@example.com" class="fw-semibold fs-sm text-decoration-none fg-body">emailkamu@example.com</a></div>
+              </div></div>
+              <div class="card rounded-7 shadow-sm"><div class="card-body p-4 d-flex flex-row align-items-center gap-4">
+                <div class="d-inline-flex align-items-center justify-content-center align-self-start bg-subtle-primary fg-primary rounded-6 p-3" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg></div>
+                <div><div class="fs-xs fg-3">Lokasi</div><div class="fw-semibold fs-sm">Subang, Jawa Barat</div></div>
+              </div></div>
+            </div>
+          </div>
+          <div class="lg:col-7">
+            <div class="card rounded-9 shadow-sm"><div class="card-body p-6 md:p-8">
+              <form id="contactForm" novalidate>
+                <div class="row g-5">
+                  <div class="md:col-6"><label for="name" class="form-label fw-medium fs-sm">Nama Lengkap</label><input type="text" class="form-control" id="name" placeholder="Nama kamu" required></div>
+                  <div class="md:col-6"><label for="email" class="form-label fw-medium fs-sm">Email</label><input type="email" class="form-control" id="email" placeholder="nama@email.com" required></div>
+                  <div class="col-12"><label for="pesan" class="form-label fw-medium fs-sm">Pesan</label><textarea class="form-control" id="pesan" rows="4" placeholder="Tulis pesan..." required></textarea></div>
+                  <div class="col-12 text-end"><button type="submit" class="btn btn-solid theme-primary rounded-pill px-6">Kirim</button></div>
+                </div>
+                <div id="formFeedback" class="alert bg-subtle-success fg-emphasis-success border border-subtle-success rounded-6 mt-5 mb-0 d-none" role="status" aria-live="polite"></div>
+              </form>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Akhir Contact -->
+  </main>
+
+  <!-- Awal Footer -->
+  <footer class="border-top bg-body py-7">
+    <div class="container">
+      <div class="d-flex flex-column md:flex-row align-items-center justify-content-between gap-4">
+        <p class="mb-0 fs-sm fg-2">Created with <span style="color:#e7008a">♥</span> by <a href="#home" class="fw-semibold fg-body text-decoration-none">Ryananda Eka Pratama</a></p>
+        <div class="d-flex align-items-center gap-5 fs-sm">
+          <a href="#about" class="fg-2 text-decoration-none">About</a>
+          <a href="#projects" class="fg-2 text-decoration-none">Projects</a>
+          <a href="#contact" class="fg-2 text-decoration-none">Contact</a>
+          <a href="#home" class="fg-primary fw-medium text-decoration-none">Ke atas ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- Akhir Footer -->
+
+  <!-- Bootstrap 6.0.0-alpha.2 JS Bundle -->
+  <script type="module" src="bootstrap-6.0.0-alpha.2-dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // 1. Light / Dark Mode
+    const themeButtons = document.querySelectorAll("[data-theme-toggle]");
+    const syncThemeUI = (theme) => {
+      const isDark = theme === "dark";
+      themeButtons.forEach((btn) => {
+        btn.setAttribute("aria-label", isDark ? "Beralih ke mode terang" : "Beralih ke mode gelap");
+        btn.querySelector(".icon-moon")?.classList.toggle("d-none", isDark);
+        btn.querySelector(".icon-sun")?.classList.toggle("d-none", !isDark);
+      });
+    };
+    syncThemeUI(document.documentElement.getAttribute("data-bs-theme"));
+    themeButtons.forEach((btn) => btn.addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-bs-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-bs-theme", next);
+      localStorage.setItem("portfolio-theme", next);
+      syncThemeUI(next);
+    }));
+
+    // 2. Tutup drawer saat link diklik
+    const navDrawer = document.getElementById("navbarNav");
+    document.querySelectorAll("#navbarNav .nav-link").forEach((link) => link.addEventListener("click", () => {
+      if (navDrawer.open) navDrawer.querySelector('[data-bs-dismiss="drawer"]').click();
+    }));
+
+    // 3. Highlight link sesuai section yang aktif
+    const sections = document.querySelectorAll("main section[id]");
+    const navLinks = document.querySelectorAll(".navbar .nav-link");
+    const setActiveNav = (id) => navLinks.forEach((link) => {
+      const active = link.getAttribute("href") === `#${id}`;
+      ["active", "fg-primary", "bg-subtle-primary", "fw-semibold"].forEach((c) => link.classList.toggle(c, active));
+      link.classList.toggle("fw-medium", !active);
+      if (active) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    });
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) setActiveNav(e.target.id); });
+    }, { rootMargin: "-25% 0px -55% 0px" });
+    sections.forEach((s) => observer.observe(s));
+    window.addEventListener("scroll", () => {
+      if (window.scrollY < 80) setActiveNav("home");
+      else if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) setActiveNav("contact");
+    }, { passive: true });
+
+    // 4. Form kontak
+    const form = document.getElementById("contactForm");
+    const feedback = document.getElementById("formFeedback");
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+      const nama = document.getElementById("name").value.trim();
+      feedback.textContent = `Terima kasih, ${nama}! Pesan Anda telah tercatat.`;
+      feedback.classList.remove("d-none");
+      form.reset();
+    });
+  </script>
+</body>
+</html>
